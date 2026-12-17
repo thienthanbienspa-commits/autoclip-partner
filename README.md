@@ -1,6 +1,9 @@
 # AutoClip — ThS. Dương Minh Triết
 Private project thienthanbienspa-commits/autoclip-partner. Engine V2.7 pinned to 7cc645dba1411e65bc105351e5f7487c00f5bf2c. Runtime uses only this repository's GITHUB_TOKEN (contents: read). No central repo credential. No source or clip copied from other projects.
 
+## Hermes Agent handoff
+Start with [HERMES_AUTOCLIP_INTEGRATION.md](HERMES_AUTOCLIP_INTEGRATION.md) (Vietnamese): separate partner-only queue, full-scan editorial review, retries, private catalog, publishing drafts and feedback. Read [BRAND_GUIDE.md](BRAND_GUIDE.md) for the verified brand context. Hermes must independently verify its authorized connection and run read-only acceptance checks before receiving a source. No automatic publishing or external agent activation.
+
 ## First run
 Verify snapshot: python scripts/verify_core.py. Install FFmpeg and Pillow. Inspect config/brand.json, publishing policy, glossary, learning config. Project enabled: **True**. Brand derived from official WordPress website and published leadership program.
 Read BRAND_GUIDE.md for source evidence, palette, editorial pillars and CTA. Run python scripts/brand_profile.py status before production. This enables private production only; no automatic posting.
