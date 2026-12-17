@@ -1,5 +1,64 @@
 {
-  "review_variants": [],
-  "terms": [],
+  "review_variants": [
+    {
+      "variants": [
+        "Dương Minh Chiết",
+        "Dương Minh Triệc",
+        "Dương Minh Triệt"
+      ],
+      "suggestion": "Dương Minh Triết"
+    },
+    {
+      "variants": [
+        "Kỷ nguyên khai xáng",
+        "Kỉ nguyên khai sáng"
+      ],
+      "suggestion": "Kỷ nguyên Khai sáng"
+    },
+    {
+      "variants": [
+        "lít đờ",
+        "li đờ"
+      ],
+      "suggestion": "Leader"
+    },
+    {
+      "variants": [
+        "dương minh triết chấm com"
+      ],
+      "suggestion": "duongminhtriet.com"
+    }
+  ],
+  "terms": [
+    "ThS. Dương Minh Triết",
+    "Dương Minh Triết",
+    "Kỷ Nguyên Khai Sáng",
+    "Nhà lãnh đạo kỷ nguyên mới",
+    "Chuyển Dịch Tư Duy Làm Chủ",
+    "Tư duy nghệ sĩ",
+    "Tư duy quản lý",
+    "Tư duy Leader",
+    "Trái tim yêu thương",
+    "Sứ mệnh rõ ràng",
+    "Đội nhóm vô địch",
+    "Dòng tiền",
+    "Công nợ",
+    "Nhân sự",
+    "Giao việc",
+    "Quản lý vi mô",
+    "Nhân bản mô hình",
+    "Mở rộng quy mô",
+    "SME",
+    "Founder",
+    "Startup",
+    "KPI",
+    "Zoom",
+    "Làm chủ bản thân",
+    "Chữa lành đứa trẻ bên trong",
+    "Chữa lành gia tộc",
+    "Khoa học tâm thức",
+    "Sang chấn tuổi thơ",
+    "duongminhtriet.com"
+  ],
   "version": 1
 }

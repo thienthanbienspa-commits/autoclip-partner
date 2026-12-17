@@ -1,7 +1,10 @@
 {
-  "base_hashtags": [],
-  "brand": "Đối tác — chờ cấu hình",
-  "cta": "Chờ CTA được xác nhận",
+  "base_hashtags": [
+    "#DuongMinhTriet",
+    "#KyNguyenKhaiSang"
+  ],
+  "brand": "ThS. Dương Minh Triết",
+  "cta": "Theo dõi ThS. Dương Minh Triết và khám phá các khóa đào tạo tại https://duongminhtriet.com",
   "minimum_ratings": {
     "accuracy": 4,
     "standalone": 3
@@ -42,16 +45,122 @@
   "topic_cooldown_days": 2,
   "topics": [
     {
-      "hashtags": [],
       "id": "agent",
+      "label": "Tư duy làm chủ và lãnh đạo",
       "keywords": [
-        "hướng dẫn",
-        "chia sẻ",
-        "kiến thức"
+        "tư duy làm chủ",
+        "lãnh đạo",
+        "nhà lãnh đạo",
+        "tư duy nghệ sĩ",
+        "tư duy quản lý",
+        "tư duy leader",
+        "trái tim yêu thương",
+        "sứ mệnh",
+        "ba trụ cột",
+        "3 trụ cột",
+        "chủ doanh nghiệp"
       ],
-      "label": "Nội dung hữu ích"
+      "hashtags": [
+        "#TuDuyLamChu",
+        "#LanhDao"
+      ]
+    },
+    {
+      "id": "team",
+      "label": "Xây dựng đội ngũ, giao việc và văn hóa",
+      "keywords": [
+        "đội nhóm",
+        "đội ngũ",
+        "giao việc",
+        "nhân sự",
+        "giữ chân nhân tài",
+        "quản lý vi mô",
+        "văn hóa doanh nghiệp",
+        "phân quyền",
+        "tuyển dụng",
+        "nhân viên",
+        "truyền cảm hứng"
+      ],
+      "hashtags": [
+        "#XayDungDoiNgu",
+        "#QuanTriNhanSu"
+      ]
+    },
+    {
+      "id": "finance",
+      "label": "Dòng tiền và vận hành doanh nghiệp",
+      "keywords": [
+        "dòng tiền",
+        "công nợ",
+        "doanh thu",
+        "lợi nhuận",
+        "chi phí",
+        "tài chính",
+        "quỹ dự phòng",
+        "thu chi",
+        "vận hành doanh nghiệp"
+      ],
+      "hashtags": [
+        "#DongTien",
+        "#QuanTriDoanhNghiep"
+      ]
+    },
+    {
+      "id": "growth",
+      "label": "Hệ thống hóa và mở rộng quy mô",
+      "keywords": [
+        "mở rộng quy mô",
+        "nhân bản mô hình",
+        "hệ thống hóa",
+        "quy trình",
+        "tăng trưởng",
+        "trần tăng trưởng",
+        "chuẩn hóa",
+        "mở rộng chi nhánh",
+        "điểm nghẽn"
+      ],
+      "hashtags": [
+        "#TangTruong",
+        "#HeThongHoa"
+      ]
+    },
+    {
+      "id": "founder",
+      "label": "Khởi nghiệp và làm chủ bản thân",
+      "keywords": [
+        "khởi nghiệp",
+        "founder",
+        "startup",
+        "làm chủ bản thân",
+        "kiệt sức",
+        "quản trị bản thân",
+        "kỷ luật",
+        "tư duy phát triển"
+      ],
+      "hashtags": [
+        "#KhoiNghiep",
+        "#PhatTrienBanThan"
+      ]
+    },
+    {
+      "id": "inner",
+      "label": "Chữa lành và phát triển nội tâm",
+      "keywords": [
+        "đứa trẻ bên trong",
+        "sang chấn tuổi thơ",
+        "chữa lành",
+        "chữa lành gia tộc",
+        "tâm thức",
+        "nội tâm",
+        "cảm xúc",
+        "tổn thương"
+      ],
+      "hashtags": [
+        "#PhatTrienNoiTam",
+        "#ChuaLanh"
+      ]
     }
   ],
   "version": 1,
-  "website": ""
+  "website": "https://duongminhtriet.com"
 }

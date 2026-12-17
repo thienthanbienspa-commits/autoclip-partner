@@ -40,7 +40,12 @@
   "timezone": "Asia/Ho_Chi_Minh",
   "tolerance_hours": 12,
   "topic_ids": [
-    "agent"
+    "agent",
+    "team",
+    "finance",
+    "growth",
+    "founder",
+    "inner"
   ],
   "version": 1,
   "windows_days": [

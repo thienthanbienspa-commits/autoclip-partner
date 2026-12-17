@@ -1,9 +1,9 @@
-# AutoClip — Đối tác — chờ cấu hình
+# AutoClip — ThS. Dương Minh Triết
 Private project thienthanbienspa-commits/autoclip-partner. Engine V2.7 pinned to 7cc645dba1411e65bc105351e5f7487c00f5bf2c. Runtime uses only this repository's GITHUB_TOKEN (contents: read). No central repo credential. No source or clip copied from other projects.
 
 ## First run
-Verify snapshot: python scripts/verify_core.py. Install FFmpeg and Pillow. Inspect config/brand.json, publishing policy, glossary, learning config. Project enabled: **False**.
-For an unconfirmed brand, fill confirmed name, website, speaker, series, CTA, hashtags, palette; update publishing policy consistently and set enabled true only after approval. Run python scripts/brand_profile.py status before production.
+Verify snapshot: python scripts/verify_core.py. Install FFmpeg and Pillow. Inspect config/brand.json, publishing policy, glossary, learning config. Project enabled: **True**. Brand derived from official WordPress website and published leadership program.
+Read BRAND_GUIDE.md for source evidence, palette, editorial pillars and CTA. Run python scripts/brand_profile.py status before production. This enables private production only; no automatic posting.
 
 1. Upload authorized source as a PRIVATE same-repository release src-* with source.mp4. Never commit media, transcript, token or cookies.
 2. Prepare job with operation prepare, job_id, source_tag. Run python scripts/brand_profile.py bind private/job.json private/job-bound.json. Submit bound JSON to queue/job.json after checking active runs.

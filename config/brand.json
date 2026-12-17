@@ -1,24 +1,27 @@
 {
-  "cta_detail": "Đón xem nội dung tiếp theo",
+  "cta_detail": "ThS. Dương Minh Triết",
   "cta_heading": "THEO DÕI",
-  "cta_label": "TÌM HIỂU THÊM",
-  "enabled": false,
-  "hashtags": [],
-  "name": "Đối tác — chờ cấu hình",
+  "cta_label": "KHÁM PHÁ KHÓA ĐÀO TẠO",
+  "enabled": true,
+  "hashtags": [
+    "#DuongMinhTriet",
+    "#KyNguyenKhaiSang"
+  ],
+  "name": "ThS. Dương Minh Triết",
   "palette": {
-    "accent": "#E9BAA3",
-    "bottom": "#47304A",
-    "highlight": "#F9DDB8",
-    "line": "#AC8197",
-    "muted": "#F1DEC9",
-    "panel": "#30253B",
-    "text": "#FFF9F4",
-    "top": "#26182B"
+    "top": "#060B19",
+    "bottom": "#0B132B",
+    "panel": "#1C2541",
+    "accent": "#D4AF37",
+    "highlight": "#FDE68A",
+    "text": "#FFFFFF",
+    "muted": "#CBD5E1",
+    "line": "#B48E22"
   },
   "project_id": "partner",
   "repository": "thienthanbienspa-commits/autoclip-partner",
-  "series": "GÓC CHIA SẺ",
-  "speaker": "Đối tác",
+  "series": "THS. DƯƠNG MINH TRIẾT · KỶ NGUYÊN KHAI SÁNG",
+  "speaker": "ThS. Dương Minh Triết",
   "version": 1,
-  "website": ""
+  "website": "https://duongminhtriet.com"
 }
