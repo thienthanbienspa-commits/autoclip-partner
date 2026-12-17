@@ -1,5 +1,33 @@
 {
   "clips": {},
+  "operations": {
+    "runs": {},
+    "tasks": {
+      "task-6280fdd059e5198dd35e8984": {
+        "created_at": "2026-12-17T07:28:48Z",
+        "history": [
+          {
+            "actor": "Hermes",
+            "at": "2026-12-17T07:28:48Z",
+            "previous": "queued",
+            "reason": "Explicit single-writer claim",
+            "status": "active"
+          }
+        ],
+        "local_source_bytes": 470026504,
+        "priority": 50,
+        "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+        "source_sha256": "d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+        "source_tag": "src-quickom-20261212-dd047623",
+        "status": "active",
+        "task_id": "task-6280fdd059e5198dd35e8984",
+        "title": "Quickom 2026-12-12 lop hoc duong minh triet",
+        "updated_at": "2026-12-17T07:28:48Z",
+        "worker": "Hermes"
+      }
+    },
+    "version": 1
+  },
   "plans": {},
   "repository": "thienthanbienspa-commits/autoclip-partner",
   "sources": {},

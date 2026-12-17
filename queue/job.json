@@ -1,0 +1,12 @@
+{
+  "job_id": "prepare-20261212-dd047623",
+  "operation": "prepare",
+  "source_tag": "src-quickom-20261212-dd047623",
+  "language": "vi",
+  "whisper_model": "medium",
+  "visual_scan": true,
+  "source_sha256": "d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+  "project_id": "partner",
+  "brand_sha256": "26ddd61fa59022957b993995794b09b6c5840f1d442c5397dcd506205b669713",
+  "project_repository": "thienthanbienspa-commits/autoclip-partner"
+}
