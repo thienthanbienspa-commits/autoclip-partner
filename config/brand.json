@@ -1,0 +1,24 @@
+{
+  "cta_detail": "Đón xem nội dung tiếp theo",
+  "cta_heading": "THEO DÕI",
+  "cta_label": "TÌM HIỂU THÊM",
+  "enabled": false,
+  "hashtags": [],
+  "name": "Đối tác — chờ cấu hình",
+  "palette": {
+    "accent": "#E9BAA3",
+    "bottom": "#47304A",
+    "highlight": "#F9DDB8",
+    "line": "#AC8197",
+    "muted": "#F1DEC9",
+    "panel": "#30253B",
+    "text": "#FFF9F4",
+    "top": "#26182B"
+  },
+  "project_id": "partner",
+  "repository": "thienthanbienspa-commits/autoclip-partner",
+  "series": "GÓC CHIA SẺ",
+  "speaker": "Đối tác",
+  "version": 1,
+  "website": ""
+}

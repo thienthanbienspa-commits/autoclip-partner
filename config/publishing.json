@@ -1,0 +1,57 @@
+{
+  "base_hashtags": [],
+  "brand": "Đối tác — chờ cấu hình",
+  "cta": "Chờ CTA được xác nhận",
+  "minimum_ratings": {
+    "accuracy": 4,
+    "standalone": 3
+  },
+  "minimum_score": 70,
+  "platforms": {
+    "facebook": {
+      "caption_chars": 520,
+      "hashtags": 5,
+      "label": "Facebook Reels",
+      "slot": "19:30",
+      "title_chars": 100
+    },
+    "tiktok": {
+      "caption_chars": 320,
+      "hashtags": 4,
+      "label": "TikTok",
+      "slot": "12:00",
+      "title_chars": 90
+    },
+    "youtube": {
+      "caption_chars": 520,
+      "hashtags": 4,
+      "label": "YouTube Shorts",
+      "slot": "20:00",
+      "title_chars": 90
+    }
+  },
+  "rubric": {
+    "accuracy": 10,
+    "clarity": 20,
+    "hook": 20,
+    "novelty": 10,
+    "practical_value": 25,
+    "standalone": 15
+  },
+  "timezone": "Asia/Ho_Chi_Minh",
+  "topic_cooldown_days": 2,
+  "topics": [
+    {
+      "hashtags": [],
+      "id": "agent",
+      "keywords": [
+        "hướng dẫn",
+        "chia sẻ",
+        "kiến thức"
+      ],
+      "label": "Nội dung hữu ích"
+    }
+  ],
+  "version": 1,
+  "website": ""
+}
