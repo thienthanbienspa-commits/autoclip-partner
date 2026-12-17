@@ -1,5 +1,1592 @@
 {
-  "clips": {},
+  "clips": {
+    "clip-0203e9c61fdebc4068357f13": {
+      "clip_id": "clip-0203e9c61fdebc4068357f13",
+      "end": 6115.92,
+      "historical_reference": false,
+      "idea": "Không có bóng tối thì làm sao biết mình là ánh sáng; không có đau khổ thì làm sao biết mình hạnh phúc.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-42f9ddeee34f17453435fa3d": {
+          "clip_fingerprint": "811496a248b073f1b431ac09b4b1911af3a5815e14dad66016fe9cdca757012a",
+          "editorial": "pending",
+          "idea": "Không có bóng tối thì làm sao biết mình là ánh sáng; không có đau khổ thì làm sao biết mình hạnh phúc.",
+          "index": 37,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-42f9ddeee34f17453435fa3d",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Không có bóng tối thì không biết mình là ánh sáng"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6074.5,
+      "title": "Không có bóng tối thì không biết mình là ánh sáng"
+    },
+    "clip-08a0cfe46d6ccd8bb64556f5": {
+      "clip_id": "clip-08a0cfe46d6ccd8bb64556f5",
+      "end": 6289.09,
+      "historical_reference": false,
+      "idea": "Có đọc hàng tỷ cuốn sách mà không hiểu mình là ai thì cũng không có giá trị gì.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-63dc2dd6d9efb7a447f10991": {
+          "clip_fingerprint": "902a8736d8bf9d7d57d207f241f6699758dfc881b8dac1578580ee720d265fd2",
+          "editorial": "pending",
+          "idea": "Có đọc hàng tỷ cuốn sách mà không hiểu mình là ai thì cũng không có giá trị gì.",
+          "index": 40,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-63dc2dd6d9efb7a447f10991",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Đọc cả tỷ cuốn sách cũng vô ích nếu không hiểu mình là ai"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6246.27,
+      "title": "Đọc cả tỷ cuốn sách cũng vô ích nếu không hiểu mình là ai"
+    },
+    "clip-0d461c0f98fb134000fecc1e": {
+      "clip_id": "clip-0d461c0f98fb134000fecc1e",
+      "end": 7044.76,
+      "historical_reference": false,
+      "idea": "Cộng đồng phải khai sáng: chia sẻ thật bằng giá trị và tình yêu của mình.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-d3625b6fe5de3b81894a2f69": {
+          "clip_fingerprint": "f4d4e991d64708c4eebdcbc182cf89a6fad6bc67bfa697839fdbcf69b77112d9",
+          "editorial": "pending",
+          "idea": "Cộng đồng phải khai sáng: chia sẻ thật bằng giá trị và tình yêu của mình.",
+          "index": 53,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-d3625b6fe5de3b81894a2f69",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Chia sẻ thật cho cộng đồng bằng giá trị của mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 7023.89,
+      "title": "Chia sẻ thật cho cộng đồng bằng giá trị của mình"
+    },
+    "clip-0e4141e10efc69313d1d0d3b": {
+      "clip_id": "clip-0e4141e10efc69313d1d0d3b",
+      "end": 3882.16,
+      "historical_reference": false,
+      "idea": "Một cá nhân xuất sắc không thể nào qua được một đội nhóm vô địch.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-b3ccd1def37e1513894e1023": {
+          "clip_fingerprint": "4db47061ee190f9ac4db0a59ac333247214ae4b577958dbbfef293cfb791db51",
+          "editorial": "pending",
+          "idea": "Một cá nhân xuất sắc không thể nào qua được một đội nhóm vô địch.",
+          "index": 6,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-b3ccd1def37e1513894e1023",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Một cá nhân xuất sắc không thể nào qua được một đội nhóm vô địch"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 3858.37,
+      "title": "Một cá nhân xuất sắc không thể nào qua được một đội nhóm vô địch"
+    },
+    "clip-0fb692d4146eb0892fe4fe32": {
+      "clip_id": "clip-0fb692d4146eb0892fe4fe32",
+      "end": 4102.1,
+      "historical_reference": false,
+      "idea": "Kinh doanh là trò chơi giá trị; đỉnh cao của nó là trò chơi cảm xúc.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-a0ddce4b8dd695d55af8b8bd": {
+          "clip_fingerprint": "72b3f6f7c52fca1adf943121453c93b364912e72dc93d6970030b055431ed89d",
+          "editorial": "pending",
+          "idea": "Kinh doanh là trò chơi giá trị; đỉnh cao của nó là trò chơi cảm xúc.",
+          "index": 10,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-a0ddce4b8dd695d55af8b8bd",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Đỉnh cao của kinh doanh là trò chơi cảm xúc"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4063.34,
+      "title": "Đỉnh cao của kinh doanh là trò chơi cảm xúc"
+    },
+    "clip-1a234cc887dc78c9ca0c9264": {
+      "clip_id": "clip-1a234cc887dc78c9ca0c9264",
+      "end": 5435.32,
+      "historical_reference": false,
+      "idea": "Có những điều không trường nào dạy — đó mới là phần khác biệt của người chủ.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-e0aa7efea6c77c1b4b223d94": {
+          "clip_fingerprint": "5a71c7c0b151f6f2284970863d59de0342eca9e6e75f9a1ffe6f605efe52194a",
+          "editorial": "pending",
+          "idea": "Có những điều không trường nào dạy — đó mới là phần khác biệt của người chủ.",
+          "index": 27,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-e0aa7efea6c77c1b4b223d94",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Điều tạo ra khác biệt của người chủ mà trường học không dạy"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5410.68,
+      "title": "Điều tạo ra khác biệt của người chủ mà trường học không dạy"
+    },
+    "clip-22a9b9b8d79c54110ad2f1bb": {
+      "clip_id": "clip-22a9b9b8d79c54110ad2f1bb",
+      "end": 7238.8,
+      "historical_reference": false,
+      "idea": "Cây xoài tháng 4 mới trái — không biết chờ đợi thì phấn đấu bao nhiêu cũng vô ích.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-5d04c8ae9f0f686cf43fd988": {
+          "clip_fingerprint": "1d8f209dabcf052b0008c161d92ae00a732bb34cae04ef619200febde8a13f1f",
+          "editorial": "pending",
+          "idea": "Cây xoài tháng 4 mới trái — không biết chờ đợi thì phấn đấu bao nhiêu cũng vô ích.",
+          "index": 59,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-5d04c8ae9f0f686cf43fd988",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nguyên tắc 6: nghệ thuật chờ đợi, thuận theo tự nhiên"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 7220.8,
+      "title": "Nguyên tắc 6: nghệ thuật chờ đợi, thuận theo tự nhiên"
+    },
+    "clip-22c8ead4303d1da6a8b1722c": {
+      "clip_id": "clip-22c8ead4303d1da6a8b1722c",
+      "end": 6623.48,
+      "historical_reference": false,
+      "idea": "Nỗi đau còn nguyên trong mình thì mình đem nó ra đối xử với nhân viên.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-b541092b6cc2ce9b35d4c094": {
+          "clip_fingerprint": "c634f6f2a4dafb4aac2bb58fc380db42594b22bfc112123a4c23d8513b5fbb3c",
+          "editorial": "pending",
+          "idea": "Nỗi đau còn nguyên trong mình thì mình đem nó ra đối xử với nhân viên.",
+          "index": 46,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-b541092b6cc2ce9b35d4c094",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Mang nỗi đau của mình để đối xử với nhân viên"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6606.28,
+      "title": "Mang nỗi đau của mình để đối xử với nhân viên"
+    },
+    "clip-23cbb2986699ca0b418590f1": {
+      "clip_id": "clip-23cbb2986699ca0b418590f1",
+      "end": 5035.16,
+      "historical_reference": false,
+      "idea": "Muốn lãnh đạo bằng tình yêu thương thì phải trả lời được câu hỏi: mình là ai.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-539ffa107b26f988f5f9e91c": {
+          "clip_fingerprint": "7cbdcccf0a7cd0d430d3ead86edbfdae75cef047926b6c4afb798f3fee0caccc",
+          "editorial": "pending",
+          "idea": "Muốn lãnh đạo bằng tình yêu thương thì phải trả lời được câu hỏi: mình là ai.",
+          "index": 21,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-539ffa107b26f988f5f9e91c",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Câu hỏi 'chúng ta là ai' và góc nhìn bản thể"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4980.12,
+      "title": "Câu hỏi 'chúng ta là ai' và góc nhìn bản thể"
+    },
+    "clip-28ddd870abba9fdd827105cd": {
+      "clip_id": "clip-28ddd870abba9fdd827105cd",
+      "end": 3648.96,
+      "historical_reference": false,
+      "idea": "Giỏi chuyên môn, giỏi quản lý, giỏi bán hàng… vẫn có thể chỉ đang vận hành bằng tư duy quản lý.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-be68d576902cb0c40af9b7e8": {
+          "clip_fingerprint": "7dba5ea07b1a5b0f37797a0a3a628e7c16211229b9754c0c54ecbbecb7b0ea41",
+          "editorial": "pending",
+          "idea": "Giỏi chuyên môn, giỏi quản lý, giỏi bán hàng… vẫn có thể chỉ đang vận hành bằng tư duy quản lý.",
+          "index": 1,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-be68d576902cb0c40af9b7e8",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Giỏi chuyên môn và quản lý vẫn chỉ là tư duy quản lý"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 3628.68,
+      "title": "Giỏi chuyên môn và quản lý vẫn chỉ là tư duy quản lý"
+    },
+    "clip-2b00a84fdf876ac5aea53977": {
+      "clip_id": "clip-2b00a84fdf876ac5aea53977",
+      "end": 5172.41,
+      "historical_reference": false,
+      "idea": "Căn dinh thự rồi cũng xuống cấp, nội thất và vàng cũng vậy — tất cả đều có giới hạn.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-c06f42bc01526939b7c01012": {
+          "clip_fingerprint": "341050f516737d64443b1e159744d369760cd535faf94e9273e3599372efcc6d",
+          "editorial": "pending",
+          "idea": "Căn dinh thự rồi cũng xuống cấp, nội thất và vàng cũng vậy — tất cả đều có giới hạn.",
+          "index": 23,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-c06f42bc01526939b7c01012",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Căn dinh thự, nội thất và vàng: ví dụ về thân, cảm xúc và tâm trí"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5103.34,
+      "title": "Căn dinh thự, nội thất và vàng: ví dụ về thân, cảm xúc và tâm trí"
+    },
+    "clip-2b34531d4592077cbe7775f6": {
+      "clip_id": "clip-2b34531d4592077cbe7775f6",
+      "end": 6215.66,
+      "historical_reference": false,
+      "idea": "Kết quả của giáo dục là tự nhận thức, không phải điểm 1 hay điểm 10.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-5f1cb7e0799c68cdadcf1e19": {
+          "clip_fingerprint": "24cb474a11fe4fba606ea34fe8959ebc6d4092995d931ec112b808df88fcbfc8",
+          "editorial": "pending",
+          "idea": "Kết quả của giáo dục là tự nhận thức, không phải điểm 1 hay điểm 10.",
+          "index": 39,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-5f1cb7e0799c68cdadcf1e19",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Kết quả của giáo dục là tự nhận thức"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6183.34,
+      "title": "Kết quả của giáo dục là tự nhận thức"
+    },
+    "clip-2c13d8e48e3836a35630db7e": {
+      "clip_id": "clip-2c13d8e48e3836a35630db7e",
+      "end": 3844.05,
+      "historical_reference": false,
+      "idea": "Tâm trí rất dễ lừa — sứ mệnh không thể xây bằng tâm trí.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-4320b87599fbe43190e9a24c": {
+          "clip_fingerprint": "7e915110ae2998d7bb21304b06b600d61b2491074ac84f570eccf7062ba97378",
+          "editorial": "pending",
+          "idea": "Tâm trí rất dễ lừa — sứ mệnh không thể xây bằng tâm trí.",
+          "index": 5,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-4320b87599fbe43190e9a24c",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Sứ mệnh không thể đi copy từ doanh nghiệp khác"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 3811.77,
+      "title": "Sứ mệnh không thể đi copy từ doanh nghiệp khác"
+    },
+    "clip-32b359a142eed5eb7acfc97b": {
+      "clip_id": "clip-32b359a142eed5eb7acfc97b",
+      "end": 3666.96,
+      "historical_reference": false,
+      "idea": "Người có sức hút thì người ta tin mình — sức hút đó phải đến từ bên trong.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-af460ee1b84ab99a35503f4c": {
+          "clip_fingerprint": "133a432012ecb643d29668e7164e7735d81ae67c76c13b7852b3266310d43530",
+          "editorial": "pending",
+          "idea": "Người có sức hút thì người ta tin mình — sức hút đó phải đến từ bên trong.",
+          "index": 2,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-af460ee1b84ab99a35503f4c",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Tư duy người chủ là tư duy tạo ra sức hút"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 3648.96,
+      "title": "Tư duy người chủ là tư duy tạo ra sức hút"
+    },
+    "clip-39379010d411cac90912d818": {
+      "clip_id": "clip-39379010d411cac90912d818",
+      "end": 6305.09,
+      "historical_reference": false,
+      "idea": "Chúng ta xứng đáng làm kinh doanh để tận hưởng cuộc sống này, chứ không phải để đau khổ.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-46a389e1b43199449d6e11b5": {
+          "clip_fingerprint": "4b6dc2d9748c8f6bbaec1f0f9d6b6b53e73b248b43c2c5678b9fdcca05d0bcb3",
+          "editorial": "pending",
+          "idea": "Chúng ta xứng đáng làm kinh doanh để tận hưởng cuộc sống này, chứ không phải để đau khổ.",
+          "index": 41,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-46a389e1b43199449d6e11b5",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Làm chủ để tận hưởng cuộc sống, không phải để chịu đựng"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6289.09,
+      "title": "Làm chủ để tận hưởng cuộc sống, không phải để chịu đựng"
+    },
+    "clip-398937e36a126f504ddf6c10": {
+      "clip_id": "clip-398937e36a126f504ddf6c10",
+      "end": 4867.55,
+      "historical_reference": false,
+      "idea": "Có bao nhiêu bằng cấp cũng chỉ làm nhà quản lý, lãnh đạo là nghệ thuật dùng người.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-38ecc5eeda1949a56d71bd0f": {
+          "clip_fingerprint": "e712a0cb3a753be325483ae5318b5cdb0ba94c9a31528805e34daa37e30fb592",
+          "editorial": "pending",
+          "idea": "Có bao nhiêu bằng cấp cũng chỉ làm nhà quản lý, lãnh đạo là nghệ thuật dùng người.",
+          "index": 18,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-38ecc5eeda1949a56d71bd0f",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Lãnh đạo là nghệ thuật dùng người"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4834.19,
+      "title": "Lãnh đạo là nghệ thuật dùng người"
+    },
+    "clip-3b2e3e1070dc53a07b46ff8d": {
+      "clip_id": "clip-3b2e3e1070dc53a07b46ff8d",
+      "end": 4048.34,
+      "historical_reference": false,
+      "idea": "Phát triển bản thân cho nhân viên trước, rồi mới phát triển kỹ năng.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-e4f878bdc1c229171e55ed24": {
+          "clip_fingerprint": "238bcd20c0f0d8552f694e971e83b8eb12db04c2a28b2212d712919dfbe69d41",
+          "editorial": "pending",
+          "idea": "Phát triển bản thân cho nhân viên trước, rồi mới phát triển kỹ năng.",
+          "index": 9,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-e4f878bdc1c229171e55ed24",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Chỉ dạy kỹ năng thì nhân viên giỏi rồi sẽ rời đi"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 3987.09,
+      "title": "Chỉ dạy kỹ năng thì nhân viên giỏi rồi sẽ rời đi"
+    },
+    "clip-42295ca4ca89945e7a42ba8a": {
+      "clip_id": "clip-42295ca4ca89945e7a42ba8a",
+      "end": 4498.8,
+      "historical_reference": false,
+      "idea": "Gỗ và kim loại trái ngược nhau mà ráp lại được thì tạo ra sự bình an.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-0a4044687110ce9ea236dc21": {
+          "clip_fingerprint": "67dda880d9613dca95e5a2b2f92a274b6263efbe6caac96805953364576530b7",
+          "editorial": "pending",
+          "idea": "Gỗ và kim loại trái ngược nhau mà ráp lại được thì tạo ra sự bình an.",
+          "index": 13,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-0a4044687110ce9ea236dc21",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Gỗ và kim loại: hai thứ trái ngược ráp lại thành sự bình an"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4423.24,
+      "title": "Gỗ và kim loại: hai thứ trái ngược ráp lại thành sự bình an"
+    },
+    "clip-44a17ce4272ce4b907a9c44f": {
+      "clip_id": "clip-44a17ce4272ce4b907a9c44f",
+      "end": 6374.54,
+      "historical_reference": false,
+      "idea": "Muốn gia đình trù phú thì lời nói, thái độ, hành vi, ngôn từ đều phải là yêu thương.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-1cecac18f98f8550004a294e": {
+          "clip_fingerprint": "946345fecc5178cf4659b7fa1ed40d957ac4048a705c5e176744cc07af57eaa6",
+          "editorial": "pending",
+          "idea": "Muốn gia đình trù phú thì lời nói, thái độ, hành vi, ngôn từ đều phải là yêu thương.",
+          "index": 42,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-1cecac18f98f8550004a294e",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Năng lượng yêu thương trong gia đình: lời nói, thái độ, hành vi"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6339.24,
+      "title": "Năng lượng yêu thương trong gia đình: lời nói, thái độ, hành vi"
+    },
+    "clip-45bd8e820e71ab93ab3ea51a": {
+      "clip_id": "clip-45bd8e820e71ab93ab3ea51a",
+      "end": 5665.41,
+      "historical_reference": false,
+      "idea": "Hôm nay con sai, ba không chấp nhận hành vi đó, nhưng ba muốn con học được bài học.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-384e2c194aad31ac47c2a6c0": {
+          "clip_fingerprint": "fbdfdbfb157ab14efc985835a9e010b59a90488808c1d937ec9a0611127048b0",
+          "editorial": "pending",
+          "idea": "Hôm nay con sai, ba không chấp nhận hành vi đó, nhưng ba muốn con học được bài học.",
+          "index": 31,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-384e2c194aad31ac47c2a6c0",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Cách dạy con: không chửi hành vi, chỉ ra bài học"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5613.65,
+      "title": "Cách dạy con: không chửi hành vi, chỉ ra bài học"
+    },
+    "clip-4c8b2626195c5f2828020ef9": {
+      "clip_id": "clip-4c8b2626195c5f2828020ef9",
+      "end": 6448.31,
+      "historical_reference": false,
+      "idea": "Khi mình phán xét, nói xấu người khác thì thật ra mình đang nói xấu chính mình.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-de4b6e4acb5d7eb730c6497d": {
+          "clip_fingerprint": "2496351276f3687adc17157fc4dbee90fb0e324c1e4b64afc72ba020db17743a",
+          "editorial": "pending",
+          "idea": "Khi mình phán xét, nói xấu người khác thì thật ra mình đang nói xấu chính mình.",
+          "index": 45,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-de4b6e4acb5d7eb730c6497d",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nói xấu người khác là đang nói xấu chính mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6428.33,
+      "title": "Nói xấu người khác là đang nói xấu chính mình"
+    },
+    "clip-5a343201f7da682000985f6c": {
+      "clip_id": "clip-5a343201f7da682000985f6c",
+      "end": 7261.36,
+      "historical_reference": false,
+      "idea": "Nhà lãnh đạo phải rèn luyện toàn thân, không so đo, không ghét tôi với ai.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-6e2677349beb268c82570c77": {
+          "clip_fingerprint": "fa10faf4bfbf69a4b6052df61cca9a59eebce9516066772f021c62b0fd6b6336",
+          "editorial": "pending",
+          "idea": "Nhà lãnh đạo phải rèn luyện toàn thân, không so đo, không ghét tôi với ai.",
+          "index": 60,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-6e2677349beb268c82570c77",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nguyên tắc 7: rèn luyện toàn thân"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 7241.8,
+      "title": "Nguyên tắc 7: rèn luyện toàn thân"
+    },
+    "clip-5cded0dabea749782c48cc6a": {
+      "clip_id": "clip-5cded0dabea749782c48cc6a",
+      "end": 5773.72,
+      "historical_reference": false,
+      "idea": "Cảm xúc là công cụ để trải nghiệm và tận hưởng cuộc sống này.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-a63d195429c3cc5a873bda82": {
+          "clip_fingerprint": "cea299312462223599246aa337625fa7de29021452c71d9ef23074e613c5f79b",
+          "editorial": "pending",
+          "idea": "Cảm xúc là công cụ để trải nghiệm và tận hưởng cuộc sống này.",
+          "index": 33,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-a63d195429c3cc5a873bda82",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Cảm xúc cũng là công cụ, không phải của mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5728.39,
+      "title": "Cảm xúc cũng là công cụ, không phải của mình"
+    },
+    "clip-643c87e45184102bc42c9824": {
+      "clip_id": "clip-643c87e45184102bc42c9824",
+      "end": 6843.51,
+      "historical_reference": false,
+      "idea": "Chúng ta không yêu chính mình thì không thể yêu được người khác.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-c18f3777c9fcb6bb8534feac": {
+          "clip_fingerprint": "ba5e6739909d3c2266a8f11c0b956ad1e563caed0cd03ef557bbeeda36f18944",
+          "editorial": "pending",
+          "idea": "Chúng ta không yêu chính mình thì không thể yêu được người khác.",
+          "index": 48,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-c18f3777c9fcb6bb8534feac",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Không yêu mình thì không thể yêu người khác"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6823.51,
+      "title": "Không yêu mình thì không thể yêu người khác"
+    },
+    "clip-6949345d821b70ef940a7b24": {
+      "clip_id": "clip-6949345d821b70ef940a7b24",
+      "end": 4935.5,
+      "historical_reference": false,
+      "idea": "Kinh là con đường, doanh là đi đến chân lý — nên kinh doanh là một con đường.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-bbb21485baaa068f1680d1e8": {
+          "clip_fingerprint": "5950678d36e39f879086b7e2c955c5300d9b740e6e053ca73572135e480261da",
+          "editorial": "pending",
+          "idea": "Kinh là con đường, doanh là đi đến chân lý — nên kinh doanh là một con đường.",
+          "index": 19,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-bbb21485baaa068f1680d1e8",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Kinh doanh là con đường đi đến chân lý"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4871.55,
+      "title": "Kinh doanh là con đường đi đến chân lý"
+    },
+    "clip-6aa56f65268e6a95a1577720": {
+      "clip_id": "clip-6aa56f65268e6a95a1577720",
+      "end": 6762.41,
+      "historical_reference": false,
+      "idea": "Không có bóng tối thì làm gì có ánh sáng; không có giới hạn thì làm gì có vô hạn.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-165b3db7ce09a7e9256f2f0e": {
+          "clip_fingerprint": "7ae6b7520b4d18e5d5fd9e37217a257d921a8e79ac5d6a7f5d74895783ad1f06",
+          "editorial": "pending",
+          "idea": "Không có bóng tối thì làm gì có ánh sáng; không có giới hạn thì làm gì có vô hạn.",
+          "index": 47,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-165b3db7ce09a7e9256f2f0e",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Không có giới hạn thì làm gì có vô hạn"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6744.62,
+      "title": "Không có giới hạn thì làm gì có vô hạn"
+    },
+    "clip-6ae049bf527c43c93f2e7ba2": {
+      "clip_id": "clip-6ae049bf527c43c93f2e7ba2",
+      "end": 4636.39,
+      "historical_reference": false,
+      "idea": "Sứ mệnh là đi tìm về chính mình và giúp người khác đi tìm về chính mình.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-633db5575c7a0312cceabb49": {
+          "clip_fingerprint": "4e6c9d5d027ff4984dba6d9ed1181e3db9bc26c313178487e0de92ef32f73407",
+          "editorial": "pending",
+          "idea": "Sứ mệnh là đi tìm về chính mình và giúp người khác đi tìm về chính mình.",
+          "index": 15,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-633db5575c7a0312cceabb49",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Kinh doanh không phải bán sản phẩm mà là giúp con người bình an"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4609.39,
+      "title": "Kinh doanh không phải bán sản phẩm mà là giúp con người bình an"
+    },
+    "clip-6b5b75045df71123850e72c9": {
+      "clip_id": "clip-6b5b75045df71123850e72c9",
+      "end": 3934.62,
+      "historical_reference": false,
+      "idea": "Người chủ xây ba đội nhóm: gia đình trù phú, công ty phát triển con người, cộng đồng khai sáng.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-a0ac17fb07d657bdeb1b4afd": {
+          "clip_fingerprint": "6023b9a3064f102cff7d2c4a143e72357427ba8d6bd5f5ea270b9472a782d48d",
+          "editorial": "pending",
+          "idea": "Người chủ xây ba đội nhóm: gia đình trù phú, công ty phát triển con người, cộng đồng khai sáng.",
+          "index": 7,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-a0ac17fb07d657bdeb1b4afd",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Ba đội nhóm của một người chủ: gia đình, công ty, cộng đồng"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 3882.16,
+      "title": "Ba đội nhóm của một người chủ: gia đình, công ty, cộng đồng"
+    },
+    "clip-6e2b85a7836b1dc9a4f4e329": {
+      "clip_id": "clip-6e2b85a7836b1dc9a4f4e329",
+      "end": 7212.8,
+      "historical_reference": false,
+      "idea": "Làm ít mà hiện hữu nhiều: xây quy trình và để năng lượng làm phần còn lại.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-0fc0d6db9ba2a3764987843f": {
+          "clip_fingerprint": "8a2cca93916b523ab0e4de139bba727b20fbe4bdf4395ac51dac658cfabec743",
+          "editorial": "pending",
+          "idea": "Làm ít mà hiện hữu nhiều: xây quy trình và để năng lượng làm phần còn lại.",
+          "index": 58,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-0fc0d6db9ba2a3764987843f",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nguyên tắc 5: làm 20%, hiện hữu 80%"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 7174.81,
+      "title": "Nguyên tắc 5: làm 20%, hiện hữu 80%"
+    },
+    "clip-74458f294a8a8008aae59f32": {
+      "clip_id": "clip-74458f294a8a8008aae59f32",
+      "end": 6895.59,
+      "historical_reference": false,
+      "idea": "Công ty phát triển nhân sự: 80% phát triển con người, 20% phát triển kỹ năng.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-7a3dd5f197b1a213137f5e38": {
+          "clip_fingerprint": "bb21eb132a48277aeed281f4dc82c0cd927d8c217fed5fb83ce7e0e62e9b454a",
+          "editorial": "pending",
+          "idea": "Công ty phát triển nhân sự: 80% phát triển con người, 20% phát triển kỹ năng.",
+          "index": 50,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-7a3dd5f197b1a213137f5e38",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "80% phát triển con người, 20% phát triển kỹ năng"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6876.32,
+      "title": "80% phát triển con người, 20% phát triển kỹ năng"
+    },
+    "clip-747609b5f9373828fe37e472": {
+      "clip_id": "clip-747609b5f9373828fe37e472",
+      "end": 3971.18,
+      "historical_reference": false,
+      "idea": "Thành công đi nữa mà gia đình không hạnh phúc thì chưa phải nhà lãnh đạo, chưa phải ông chủ.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-4d98a0fe7966f61d1cd2f67a": {
+          "clip_fingerprint": "36de0702df0607bf486a2bd158da36aba81bf53d91ef3b560326cc4dd3d5ab31",
+          "editorial": "pending",
+          "idea": "Thành công đi nữa mà gia đình không hạnh phúc thì chưa phải nhà lãnh đạo, chưa phải ông chủ.",
+          "index": 8,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-4d98a0fe7966f61d1cd2f67a",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Thành công mà gia đình không hạnh phúc thì chưa phải người chủ"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 3944.62,
+      "title": "Thành công mà gia đình không hạnh phúc thì chưa phải người chủ"
+    },
+    "clip-756cdf92b1c1d8ef3be54394": {
+      "clip_id": "clip-756cdf92b1c1d8ef3be54394",
+      "end": 4221.54,
+      "historical_reference": false,
+      "idea": "Làm sứ mệnh mà không hiểu vì sao thì không thể xây doanh nghiệp lớn.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-7b7154abfb1202b0a99eee33": {
+          "clip_fingerprint": "fb9cfca4c38d84024319d3bf5cf320e8fa0bbc4c6c630060716a339c064b3127",
+          "editorial": "pending",
+          "idea": "Làm sứ mệnh mà không hiểu vì sao thì không thể xây doanh nghiệp lớn.",
+          "index": 12,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-7b7154abfb1202b0a99eee33",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Không hiểu sứ mệnh thì không mở rộng được doanh nghiệp"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4193.75,
+      "title": "Không hiểu sứ mệnh thì không mở rộng được doanh nghiệp"
+    },
+    "clip-7648f3307d83e0aa9dcc23f7": {
+      "clip_id": "clip-7648f3307d83e0aa9dcc23f7",
+      "end": 5251.44,
+      "historical_reference": false,
+      "idea": "Trong dinh thự đó, thứ vĩnh hằng là khoảng không vô hình — linh hồn của chúng ta.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-b8a819242d49a698cf4e1e01": {
+          "clip_fingerprint": "a2aac33239ba4a1b8f524efa624532672686d2b88f234847135551737dd41433",
+          "editorial": "pending",
+          "idea": "Trong dinh thự đó, thứ vĩnh hằng là khoảng không vô hình — linh hồn của chúng ta.",
+          "index": 24,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-b8a819242d49a698cf4e1e01",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Khoảng không vô hình: nơi linh hồn chúng ta trú ngụ"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5191.88,
+      "title": "Khoảng không vô hình: nơi linh hồn chúng ta trú ngụ"
+    },
+    "clip-7d70931fa366d4d809d49f33": {
+      "clip_id": "clip-7d70931fa366d4d809d49f33",
+      "end": 5384.12,
+      "historical_reference": false,
+      "idea": "Vũ trụ chỉ có hiện tại — người làm kinh doanh cũng phải học cách hiện hữu.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-0d7501639e1130972ce3d218": {
+          "clip_fingerprint": "cb3b6a5ef3624eedbaffcd53c01ce57ef35569c0565e946a2f09ec29f35038b6",
+          "editorial": "pending",
+          "idea": "Vũ trụ chỉ có hiện tại — người làm kinh doanh cũng phải học cách hiện hữu.",
+          "index": 26,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-0d7501639e1130972ce3d218",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Đặc tính thứ nhất của linh hồn: hiện hữu khắp nơi"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5333.65,
+      "title": "Đặc tính thứ nhất của linh hồn: hiện hữu khắp nơi"
+    },
+    "clip-8467a47148d20b09355594be": {
+      "clip_id": "clip-8467a47148d20b09355594be",
+      "end": 7315.23,
+      "historical_reference": false,
+      "idea": "Muốn giúp ai thành công thì mình phải là người đã trải nghiệm trước.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-aa6584a2201914bb966e9285": {
+          "clip_fingerprint": "bbf6abe8c0c7f012f6594f2a2b4c97655438a0620a475c7647c9a3ee7c62a3db",
+          "editorial": "pending",
+          "idea": "Muốn giúp ai thành công thì mình phải là người đã trải nghiệm trước.",
+          "index": 61,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-aa6584a2201914bb966e9285",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nguyên tắc 10: muốn giúp ai thành công thì phải đi trước"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 7286.36,
+      "title": "Nguyên tắc 10: muốn giúp ai thành công thì phải đi trước"
+    },
+    "clip-8608cb71f6c6378da5c3dd70": {
+      "clip_id": "clip-8608cb71f6c6378da5c3dd70",
+      "end": 5105.34,
+      "historical_reference": false,
+      "idea": "Tâm trí và cảm xúc là công cụ được trang bị — đừng vướng vào đúng sai vì chúng.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-927f95e0cc3470e3fc39fe6c": {
+          "clip_fingerprint": "5fcdaa340fc6acc549078cd7584c7b7fe2314557ba4ea5880ef62ddcbf4bea2a",
+          "editorial": "pending",
+          "idea": "Tâm trí và cảm xúc là công cụ được trang bị — đừng vướng vào đúng sai vì chúng.",
+          "index": 22,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-927f95e0cc3470e3fc39fe6c",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Tâm trí và cảm xúc chỉ là công cụ, không phải của mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5074.13,
+      "title": "Tâm trí và cảm xúc chỉ là công cụ, không phải của mình"
+    },
+    "clip-925c4326c9921c618f9c2a46": {
+      "clip_id": "clip-925c4326c9921c618f9c2a46",
+      "end": 5502.24,
+      "historical_reference": false,
+      "idea": "Họ tập hợp được người tinh hoa vì hiểu rằng con người chỉ là một bản thể.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-a208ad5f5a3f6dde65cd778e": {
+          "clip_fingerprint": "c15cef16bebba391697c9cbff9ce79033bb0ac6424c9145593f88abb38bc4863",
+          "editorial": "pending",
+          "idea": "Họ tập hợp được người tinh hoa vì hiểu rằng con người chỉ là một bản thể.",
+          "index": 28,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-a208ad5f5a3f6dde65cd778e",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Bí mật tập hợp người giỏi của các ông chủ lớn"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5472.76,
+      "title": "Bí mật tập hợp người giỏi của các ông chủ lớn"
+    },
+    "clip-92eb137ab387d499efd3972f": {
+      "clip_id": "clip-92eb137ab387d499efd3972f",
+      "end": 5724.39,
+      "historical_reference": false,
+      "idea": "Không chấp nhận hành vi, nhưng vẫn tin người kia sẽ học được bài học cho chính họ.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-f990c64e206f90c14b84f652": {
+          "clip_fingerprint": "42e7c2f02989868a150b7b5b4df57db9c1b61d0ea485d992eb9249e103663548",
+          "editorial": "pending",
+          "idea": "Không chấp nhận hành vi, nhưng vẫn tin người kia sẽ học được bài học cho chính họ.",
+          "index": 32,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-f990c64e206f90c14b84f652",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Anh không chấp nhận hành vi này, nhưng anh tin em sẽ học được"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5691.29,
+      "title": "Anh không chấp nhận hành vi này, nhưng anh tin em sẽ học được"
+    },
+    "clip-95351917edea43b48456420b": {
+      "clip_id": "clip-95351917edea43b48456420b",
+      "end": 4709.7,
+      "historical_reference": false,
+      "idea": "Phải buông bỏ cái tôi để yêu thương ngay cả người khác hệ phái với mình.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-c402852615a4cb11e1e705ae": {
+          "clip_fingerprint": "ec162ed2cd0672cc49d9c50b6ac3df899af915199bd21b7c9b7199b30f93aa32",
+          "editorial": "pending",
+          "idea": "Phải buông bỏ cái tôi để yêu thương ngay cả người khác hệ phái với mình.",
+          "index": 16,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-c402852615a4cb11e1e705ae",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Buông bỏ cái bảng ngã để lãnh đạo bằng tình yêu thương"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4669.7,
+      "title": "Buông bỏ cái bảng ngã để lãnh đạo bằng tình yêu thương"
+    },
+    "clip-9c2c7c8820fabb1f1caaff26": {
+      "clip_id": "clip-9c2c7c8820fabb1f1caaff26",
+      "end": 7174.81,
+      "historical_reference": false,
+      "idea": "Nhà lãnh đạo không cần áp đặt, không khống chế, không ra lệnh.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-26a069ecf048cc0d716ff0e7": {
+          "clip_fingerprint": "cc0a41dbf7d18e5f0d4ed7fb2140228955457b1f6a0d71a8d309f0108fb6128d",
+          "editorial": "pending",
+          "idea": "Nhà lãnh đạo không cần áp đặt, không khống chế, không ra lệnh.",
+          "index": 57,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-26a069ecf048cc0d716ff0e7",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nguyên tắc 4: không áp đặt, không khống chế, đi theo trực giác"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 7154.37,
+      "title": "Nguyên tắc 4: không áp đặt, không khống chế, đi theo trực giác"
+    },
+    "clip-9fd4f1ed253de54c347f3c54": {
+      "clip_id": "clip-9fd4f1ed253de54c347f3c54",
+      "end": 6403.33,
+      "historical_reference": false,
+      "idea": "Mang tư duy quản lý về nhà là tạo ra tâm thức nỗi sợ giữa vợ chồng, cha con.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-d2d92e8eea6366de1e278358": {
+          "clip_fingerprint": "3cc29f749a16a055dcf199f73a106d20031ad0ec0cc5843fadd7b1873ea2dd04",
+          "editorial": "pending",
+          "idea": "Mang tư duy quản lý về nhà là tạo ra tâm thức nỗi sợ giữa vợ chồng, cha con.",
+          "index": 43,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-d2d92e8eea6366de1e278358",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Đừng mang tư duy quản lý về quản lý gia đình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6374.54,
+      "title": "Đừng mang tư duy quản lý về quản lý gia đình"
+    },
+    "clip-9fec13d5b49e0ce9d823f4f1": {
+      "clip_id": "clip-9fec13d5b49e0ce9d823f4f1",
+      "end": 5863.55,
+      "historical_reference": false,
+      "idea": "Cơ thể vật lý là công cụ để hành động và để tận hưởng cuộc sống.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-a9fcdda8e453d80df83967c2": {
+          "clip_fingerprint": "d7cb3eda25d99cb8adf86b006db7c4680f04c7906ca09b6c6dea0dde91699f5d",
+          "editorial": "pending",
+          "idea": "Cơ thể vật lý là công cụ để hành động và để tận hưởng cuộc sống.",
+          "index": 34,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-a9fcdda8e453d80df83967c2",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Cơ thể vật lý là công cụ để hành động và tận hưởng"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5819.0,
+      "title": "Cơ thể vật lý là công cụ để hành động và tận hưởng"
+    },
+    "clip-a1c252d4dcff9afc86a039bd": {
+      "clip_id": "clip-a1c252d4dcff9afc86a039bd",
+      "end": 4963.5,
+      "historical_reference": false,
+      "idea": "Làm như không làm, lãnh đạo như không lãnh đạo — thuận theo tự nhiên và rất bình an.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-ffc3aea6190e35bfa1904dfe": {
+          "clip_fingerprint": "1f341fa3fdbc4ba1278632fc069a7434c20d6689dde2f62c5d4557e193ca292c",
+          "editorial": "pending",
+          "idea": "Làm như không làm, lãnh đạo như không lãnh đạo — thuận theo tự nhiên và rất bình an.",
+          "index": 20,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-ffc3aea6190e35bfa1904dfe",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Làm như không làm, lãnh đạo như không lãnh đạo"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4941.52,
+      "title": "Làm như không làm, lãnh đạo như không lãnh đạo"
+    },
+    "clip-a690e5aef9b0fc0337a913c6": {
+      "clip_id": "clip-a690e5aef9b0fc0337a913c6",
+      "end": 3811.77,
+      "historical_reference": false,
+      "idea": "EQ giúp một phần nhỏ hành động; OQ và SQ mới là phần cảm xúc và linh hồn.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-7d3b38170c366cad89d9a09c": {
+          "clip_fingerprint": "1849ed8e47c8c9df277a1a2cf75c39b0b10916ca9180c61d93e1ed698e0de184",
+          "editorial": "pending",
+          "idea": "EQ giúp một phần nhỏ hành động; OQ và SQ mới là phần cảm xúc và linh hồn.",
+          "index": 4,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-7d3b38170c366cad89d9a09c",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Ba chỉ số EQ - OQ - SQ: vì sao phần lớn doanh nghiệp chỉ đi được 5-10%"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 3730.77,
+      "title": "Ba chỉ số EQ - OQ - SQ: vì sao phần lớn doanh nghiệp chỉ đi được 5-10%"
+    },
+    "clip-b519744e3359ec5f952c869e": {
+      "clip_id": "clip-b519744e3359ec5f952c869e",
+      "end": 5613.65,
+      "historical_reference": false,
+      "idea": "Là nhà lãnh đạo phải bao dung được mọi người, không loại trừ ai.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-80a762f9fc8ee22294da616f": {
+          "clip_fingerprint": "e064dba481a5ccbeee3e0c3eb22a02d6981fcaf2351a724511af1b0f6e6401bc",
+          "editorial": "pending",
+          "idea": "Là nhà lãnh đạo phải bao dung được mọi người, không loại trừ ai.",
+          "index": 30,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-80a762f9fc8ee22294da616f",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Lớn lao: bao dung được tất cả anh em đồng đội"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5593.65,
+      "title": "Lớn lao: bao dung được tất cả anh em đồng đội"
+    },
+    "clip-b8e9da5ee99709e30c38db07": {
+      "clip_id": "clip-b8e9da5ee99709e30c38db07",
+      "end": 6865.32,
+      "historical_reference": false,
+      "idea": "Giá trị tự thân đến từ bên trong, từ sự xứng đáng của chính mình.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-28c2da2c48cc70a358a95d8f": {
+          "clip_fingerprint": "9f993a1ef20ed44f8d8480d73de2950fb29645e6140b06ac0295f73853c8da81",
+          "editorial": "pending",
+          "idea": "Giá trị tự thân đến từ bên trong, từ sự xứng đáng của chính mình.",
+          "index": 49,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-28c2da2c48cc70a358a95d8f",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Giá trị tự thân đến từ sự xứng đáng bên trong mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6843.51,
+      "title": "Giá trị tự thân đến từ sự xứng đáng bên trong mình"
+    },
+    "clip-c4078ed131dc89c7c4366f9e": {
+      "clip_id": "clip-c4078ed131dc89c7c4366f9e",
+      "end": 4561.78,
+      "historical_reference": false,
+      "idea": "Là ông chủ đừng đúng sai với vợ, với con, với nhân viên — hãy chấp nhận và yêu thương họ bằng trái tim.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-d160f3cfff6e2be7d9600022": {
+          "clip_fingerprint": "c5c80105eb3dd83fc9e2b87d39f77fc21d609808a177fc901fa929ef6c354cf4",
+          "editorial": "pending",
+          "idea": "Là ông chủ đừng đúng sai với vợ, với con, với nhân viên — hãy chấp nhận và yêu thương họ bằng trái tim.",
+          "index": 14,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-d160f3cfff6e2be7d9600022",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Đừng đúng sai với vợ, con và nhân viên của mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4531.78,
+      "title": "Đừng đúng sai với vợ, con và nhân viên của mình"
+    },
+    "clip-d05d3fb869b37de9b74ee9fa": {
+      "clip_id": "clip-d05d3fb869b37de9b74ee9fa",
+      "end": 7104.71,
+      "historical_reference": false,
+      "idea": "Nhà lãnh đạo làm việc bằng SQ, OQ, EQ phải cân bằng nhau.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-7bf620db573c8b59725f8d06": {
+          "clip_fingerprint": "0ce309062d4f2bf796b5571a569b3ce410ae8c68c3bf7e890231b303deeac95f",
+          "editorial": "pending",
+          "idea": "Nhà lãnh đạo làm việc bằng SQ, OQ, EQ phải cân bằng nhau.",
+          "index": 54,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-7bf620db573c8b59725f8d06",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nguyên tắc 1: làm việc bằng linh hồn, trái tim và ba chỉ số"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 7044.76,
+      "title": "Nguyên tắc 1: làm việc bằng linh hồn, trái tim và ba chỉ số"
+    },
+    "clip-d1109d9af046d6d289568b3e": {
+      "clip_id": "clip-d1109d9af046d6d289568b3e",
+      "end": 6428.33,
+      "historical_reference": false,
+      "idea": "Mọi mối quan hệ đều là tấm gương để mình soi lại, đừng đổ lỗi cho người khác.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-2350949d89700b5f2d38928c": {
+          "clip_fingerprint": "822333f32be2333ada3f35dca8a021c3c1025495f4cd6b6c5ed17ac761e13b29",
+          "editorial": "pending",
+          "idea": "Mọi mối quan hệ đều là tấm gương để mình soi lại, đừng đổ lỗi cho người khác.",
+          "index": 44,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-2350949d89700b5f2d38928c",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Mọi mối quan hệ đều là tấm gương của chính mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6403.33,
+      "title": "Mọi mối quan hệ đều là tấm gương của chính mình"
+    },
+    "clip-d3ae22c3314a62904861fc3a": {
+      "clip_id": "clip-d3ae22c3314a62904861fc3a",
+      "end": 6939.64,
+      "historical_reference": false,
+      "idea": "Nhân viên nhìn vào túi tiền của sếp là vì họ đang mang lương tâm của gia đình họ.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-62b9ba69710fd1f5af46fa89": {
+          "clip_fingerprint": "3c3d8232377a7d306151254d9d06710053c8a1c9c7e1bb848a7d5f4088039cf0",
+          "editorial": "pending",
+          "idea": "Nhân viên nhìn vào túi tiền của sếp là vì họ đang mang lương tâm của gia đình họ.",
+          "index": 51,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-62b9ba69710fd1f5af46fa89",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nhân viên mang lương tâm của gia đình họ vào doanh nghiệp"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6895.59,
+      "title": "Nhân viên mang lương tâm của gia đình họ vào doanh nghiệp"
+    },
+    "clip-db4b2a72fca9beef3916a6a0": {
+      "clip_id": "clip-db4b2a72fca9beef3916a6a0",
+      "end": 7133.09,
+      "historical_reference": false,
+      "idea": "Sống đơn giản, nói rõ ràng — vì sự thật thì rất đơn giản.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-3244b547c6a493f24c461526": {
+          "clip_fingerprint": "ac17db389da331c0332e4b48038c8e8bb820675d747753ac8c5f2aa6ef3245ad",
+          "editorial": "pending",
+          "idea": "Sống đơn giản, nói rõ ràng — vì sự thật thì rất đơn giản.",
+          "index": 55,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-3244b547c6a493f24c461526",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nguyên tắc 2: nhà lãnh đạo sống rất đơn giản"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 7107.71,
+      "title": "Nguyên tắc 2: nhà lãnh đạo sống rất đơn giản"
+    },
+    "clip-dc31ea9086fb51372a0168a6": {
+      "clip_id": "clip-dc31ea9086fb51372a0168a6",
+      "end": 4759.8,
+      "historical_reference": false,
+      "idea": "Giá trị cốt lõi của nhà lãnh đạo là tình yêu thương, không phải tính cách.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-efb6bf75b4bb995a87844933": {
+          "clip_fingerprint": "d5e14200f82c4d18a954bb26d54d1fb0f5437cd53fb05ad3a248ae18027ad034",
+          "editorial": "pending",
+          "idea": "Giá trị cốt lõi của nhà lãnh đạo là tình yêu thương, không phải tính cách.",
+          "index": 17,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-efb6bf75b4bb995a87844933",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Giá trị cốt lõi của nhà lãnh đạo là tình yêu thương"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4715.7,
+      "title": "Giá trị cốt lõi của nhà lãnh đạo là tình yêu thương"
+    },
+    "clip-de6cbc8bbc73ba3f0ea0e7d2": {
+      "clip_id": "clip-de6cbc8bbc73ba3f0ea0e7d2",
+      "end": 5906.92,
+      "historical_reference": false,
+      "idea": "Ba luôn yêu thương con; những giới hạn của con sẽ đưa con đi tìm sự vô hạn của chính mình.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-a09ab2f98685709d545964ba": {
+          "clip_fingerprint": "cb51086f8689660ccf9ce7080435a9bffe49db9a9c7ab61d2e59f8d35ac6cf76",
+          "editorial": "pending",
+          "idea": "Ba luôn yêu thương con; những giới hạn của con sẽ đưa con đi tìm sự vô hạn của chính mình.",
+          "index": 35,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-a09ab2f98685709d545964ba",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Ba biết giới hạn của con là bài học để con tìm ra vô hạn của mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5869.55,
+      "title": "Ba biết giới hạn của con là bài học để con tìm ra vô hạn của mình"
+    },
+    "clip-e7ed3d63218d41b6812fd208": {
+      "clip_id": "clip-e7ed3d63218d41b6812fd208",
+      "end": 6053.65,
+      "historical_reference": false,
+      "idea": "Nhà lãnh đạo phải biết giải quyết vấn đề cho người khác: giới hạn của họ là sự vô hạn của mình.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-8719acfd3b0c7884471c4953": {
+          "clip_fingerprint": "ce94f77db9f6b403480bed26ce482b043337ea99e603e6d41732ecf5cdedc298",
+          "editorial": "pending",
+          "idea": "Nhà lãnh đạo phải biết giải quyết vấn đề cho người khác: giới hạn của họ là sự vô hạn của mình.",
+          "index": 36,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-8719acfd3b0c7884471c4953",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Giới hạn của người khác là sự vô hạn của mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6037.56,
+      "title": "Giới hạn của người khác là sự vô hạn của mình"
+    },
+    "clip-ebc98bb0a15ed14cb6f4d388": {
+      "clip_id": "clip-ebc98bb0a15ed14cb6f4d388",
+      "end": 7154.37,
+      "historical_reference": false,
+      "idea": "Năng lượng dương đẩy đội nhóm đi, năng lượng âm nuôi dưỡng đội nhóm.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-4b378ddd782eefb3e2997a1a": {
+          "clip_fingerprint": "9f3ea9a8c99c63b9c144accfdf2835e407949ca70cb2206e4299d1f5747c45fc",
+          "editorial": "pending",
+          "idea": "Năng lượng dương đẩy đội nhóm đi, năng lượng âm nuôi dưỡng đội nhóm.",
+          "index": 56,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-4b378ddd782eefb3e2997a1a",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Nguyên tắc 3: âm dương cân bằng trong đội nhóm"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 7133.09,
+      "title": "Nguyên tắc 3: âm dương cân bằng trong đội nhóm"
+    },
+    "clip-ef3a60289640e742d0dba98a": {
+      "clip_id": "clip-ef3a60289640e742d0dba98a",
+      "end": 6169.27,
+      "historical_reference": false,
+      "idea": "Làm kinh doanh mà đau khổ là vì chưa có tư duy này.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-37d96e8d56a2a9cf200d61e1": {
+          "clip_fingerprint": "9e928e7a9212862631b4be0baffe255675fbeda1b80e688ed959580ce9df7300",
+          "editorial": "pending",
+          "idea": "Làm kinh doanh mà đau khổ là vì chưa có tư duy này.",
+          "index": 38,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-37d96e8d56a2a9cf200d61e1",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Đau khổ khi làm kinh doanh đến từ tư duy"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6134.37,
+      "title": "Đau khổ khi làm kinh doanh đến từ tư duy"
+    },
+    "clip-ef5c653031e153fc7abf5884": {
+      "clip_id": "clip-ef5c653031e153fc7abf5884",
+      "end": 6990.24,
+      "historical_reference": false,
+      "idea": "Không chữa lành thì nỗi đau của nhân viên sẽ đánh nát doanh nghiệp của mình.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-7ace70cb84d31967a561944c": {
+          "clip_fingerprint": "2bcb225c8a8935318d7bda46c0d546127e5de0e146111b84593ad356ad339d99",
+          "editorial": "pending",
+          "idea": "Không chữa lành thì nỗi đau của nhân viên sẽ đánh nát doanh nghiệp của mình.",
+          "index": 52,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-7ace70cb84d31967a561944c",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Chữa lành cho nhân viên trước khi dạy kỹ năng"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 6941.64,
+      "title": "Chữa lành cho nhân viên trước khi dạy kỹ năng"
+    },
+    "clip-f30d4cf3175e76afa57ad908": {
+      "clip_id": "clip-f30d4cf3175e76afa57ad908",
+      "end": 3720.77,
+      "historical_reference": false,
+      "idea": "90% doanh nghiệp làm sứ mệnh theo cách copy bằng kỹ thuật.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-6de081dd41cce9af8d161dcf": {
+          "clip_fingerprint": "0b7fd33c9de1555ba861d62c6238aa50ffd77e55deee91976169110d545e0bb1",
+          "editorial": "pending",
+          "idea": "90% doanh nghiệp làm sứ mệnh theo cách copy bằng kỹ thuật.",
+          "index": 3,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-6de081dd41cce9af8d161dcf",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Sứ mệnh doanh nghiệp phải đến từ linh hồn"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 3666.96,
+      "title": "Sứ mệnh doanh nghiệp phải đến từ linh hồn"
+    },
+    "clip-f33a63b7bb120150420c48ff": {
+      "clip_id": "clip-f33a63b7bb120150420c48ff",
+      "end": 5566.41,
+      "historical_reference": false,
+      "idea": "Muốn có người giỏi về với mình thì mình phải sản xuất ra được cảm xúc.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-45e4300f88c7948abc1ac0a9": {
+          "clip_fingerprint": "da6a7e5a6c26554bbd9ade922c0c9f11a7c9287d7ed11965c8fb6539c801cba6",
+          "editorial": "pending",
+          "idea": "Muốn có người giỏi về với mình thì mình phải sản xuất ra được cảm xúc.",
+          "index": 29,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-45e4300f88c7948abc1ac0a9",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Đồng thanh tương ứng, đồng khí tương cầu"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5542.16,
+      "title": "Đồng thanh tương ứng, đồng khí tương cầu"
+    },
+    "clip-f88d6f9a88377a8c71396a0b": {
+      "clip_id": "clip-f88d6f9a88377a8c71396a0b",
+      "end": 4161.92,
+      "historical_reference": false,
+      "idea": "Tôi đi làm sự nghiệp không phải để giúp người khác, mà phải đi tìm về chính mình trước.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-94c0887c526c5b1977da875c": {
+          "clip_fingerprint": "ccb3a56e449d2d7bf57cacb6ef6ee2b6e938394ca06e9442443600969a5c1185",
+          "editorial": "pending",
+          "idea": "Tôi đi làm sự nghiệp không phải để giúp người khác, mà phải đi tìm về chính mình trước.",
+          "index": 11,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-94c0887c526c5b1977da875c",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Sứ mệnh là con đường đi tìm sự thật của chính mình"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 4102.1,
+      "title": "Sứ mệnh là con đường đi tìm sự thật của chính mình"
+    },
+    "clip-f9443e9071c7e2cf1a355a27": {
+      "clip_id": "clip-f9443e9071c7e2cf1a355a27",
+      "end": 5299.91,
+      "historical_reference": false,
+      "idea": "Sóng lớn sóng nhỏ đánh xong rồi cũng quay về với đại dương.",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "revisions": {
+        "render-fa1ee81ae2b8a506d84d2188": {
+          "clip_fingerprint": "ecb3193e0aca5f3183bdef080617d104f68a9e8f7c2af71352470783bb5eb39d",
+          "editorial": "pending",
+          "idea": "Sóng lớn sóng nhỏ đánh xong rồi cũng quay về với đại dương.",
+          "index": 25,
+          "job_id": "scan-20261212-dd047623",
+          "plan_sha256": "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091",
+          "published": [],
+          "registered_at": "2026-12-17T11:45:56Z",
+          "revision_id": "render-fa1ee81ae2b8a506d84d2188",
+          "storage": "not_archived",
+          "technical": "planned",
+          "title": "Sóng nào rồi cũng trở về với đại dương"
+        }
+      },
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "start": 5251.44,
+      "title": "Sóng nào rồi cũng trở về với đại dương"
+    }
+  },
   "operations": {
     "runs": {},
     "tasks": {
@@ -28,8 +1615,344 @@
     },
     "version": 1
   },
-  "plans": {},
+  "plans": {
+    "55b0fee9bf8ad6d4df0f6d6719d5af42776fc571cbe1d7080f9744eba5254091": {
+      "brand_sha256": "26ddd61fa59022957b993995794b09b6c5840f1d442c5397dcd506205b669713",
+      "indices": {
+        "1": {
+          "clip_fingerprint": "7dba5ea07b1a5b0f37797a0a3a628e7c16211229b9754c0c54ecbbecb7b0ea41",
+          "clip_id": "clip-28ddd870abba9fdd827105cd",
+          "revision_id": "render-be68d576902cb0c40af9b7e8"
+        },
+        "10": {
+          "clip_fingerprint": "72b3f6f7c52fca1adf943121453c93b364912e72dc93d6970030b055431ed89d",
+          "clip_id": "clip-0fb692d4146eb0892fe4fe32",
+          "revision_id": "render-a0ddce4b8dd695d55af8b8bd"
+        },
+        "11": {
+          "clip_fingerprint": "ccb3a56e449d2d7bf57cacb6ef6ee2b6e938394ca06e9442443600969a5c1185",
+          "clip_id": "clip-f88d6f9a88377a8c71396a0b",
+          "revision_id": "render-94c0887c526c5b1977da875c"
+        },
+        "12": {
+          "clip_fingerprint": "fb9cfca4c38d84024319d3bf5cf320e8fa0bbc4c6c630060716a339c064b3127",
+          "clip_id": "clip-756cdf92b1c1d8ef3be54394",
+          "revision_id": "render-7b7154abfb1202b0a99eee33"
+        },
+        "13": {
+          "clip_fingerprint": "67dda880d9613dca95e5a2b2f92a274b6263efbe6caac96805953364576530b7",
+          "clip_id": "clip-42295ca4ca89945e7a42ba8a",
+          "revision_id": "render-0a4044687110ce9ea236dc21"
+        },
+        "14": {
+          "clip_fingerprint": "c5c80105eb3dd83fc9e2b87d39f77fc21d609808a177fc901fa929ef6c354cf4",
+          "clip_id": "clip-c4078ed131dc89c7c4366f9e",
+          "revision_id": "render-d160f3cfff6e2be7d9600022"
+        },
+        "15": {
+          "clip_fingerprint": "4e6c9d5d027ff4984dba6d9ed1181e3db9bc26c313178487e0de92ef32f73407",
+          "clip_id": "clip-6ae049bf527c43c93f2e7ba2",
+          "revision_id": "render-633db5575c7a0312cceabb49"
+        },
+        "16": {
+          "clip_fingerprint": "ec162ed2cd0672cc49d9c50b6ac3df899af915199bd21b7c9b7199b30f93aa32",
+          "clip_id": "clip-95351917edea43b48456420b",
+          "revision_id": "render-c402852615a4cb11e1e705ae"
+        },
+        "17": {
+          "clip_fingerprint": "d5e14200f82c4d18a954bb26d54d1fb0f5437cd53fb05ad3a248ae18027ad034",
+          "clip_id": "clip-dc31ea9086fb51372a0168a6",
+          "revision_id": "render-efb6bf75b4bb995a87844933"
+        },
+        "18": {
+          "clip_fingerprint": "e712a0cb3a753be325483ae5318b5cdb0ba94c9a31528805e34daa37e30fb592",
+          "clip_id": "clip-398937e36a126f504ddf6c10",
+          "revision_id": "render-38ecc5eeda1949a56d71bd0f"
+        },
+        "19": {
+          "clip_fingerprint": "5950678d36e39f879086b7e2c955c5300d9b740e6e053ca73572135e480261da",
+          "clip_id": "clip-6949345d821b70ef940a7b24",
+          "revision_id": "render-bbb21485baaa068f1680d1e8"
+        },
+        "2": {
+          "clip_fingerprint": "133a432012ecb643d29668e7164e7735d81ae67c76c13b7852b3266310d43530",
+          "clip_id": "clip-32b359a142eed5eb7acfc97b",
+          "revision_id": "render-af460ee1b84ab99a35503f4c"
+        },
+        "20": {
+          "clip_fingerprint": "1f341fa3fdbc4ba1278632fc069a7434c20d6689dde2f62c5d4557e193ca292c",
+          "clip_id": "clip-a1c252d4dcff9afc86a039bd",
+          "revision_id": "render-ffc3aea6190e35bfa1904dfe"
+        },
+        "21": {
+          "clip_fingerprint": "7cbdcccf0a7cd0d430d3ead86edbfdae75cef047926b6c4afb798f3fee0caccc",
+          "clip_id": "clip-23cbb2986699ca0b418590f1",
+          "revision_id": "render-539ffa107b26f988f5f9e91c"
+        },
+        "22": {
+          "clip_fingerprint": "5fcdaa340fc6acc549078cd7584c7b7fe2314557ba4ea5880ef62ddcbf4bea2a",
+          "clip_id": "clip-8608cb71f6c6378da5c3dd70",
+          "revision_id": "render-927f95e0cc3470e3fc39fe6c"
+        },
+        "23": {
+          "clip_fingerprint": "341050f516737d64443b1e159744d369760cd535faf94e9273e3599372efcc6d",
+          "clip_id": "clip-2b00a84fdf876ac5aea53977",
+          "revision_id": "render-c06f42bc01526939b7c01012"
+        },
+        "24": {
+          "clip_fingerprint": "a2aac33239ba4a1b8f524efa624532672686d2b88f234847135551737dd41433",
+          "clip_id": "clip-7648f3307d83e0aa9dcc23f7",
+          "revision_id": "render-b8a819242d49a698cf4e1e01"
+        },
+        "25": {
+          "clip_fingerprint": "ecb3193e0aca5f3183bdef080617d104f68a9e8f7c2af71352470783bb5eb39d",
+          "clip_id": "clip-f9443e9071c7e2cf1a355a27",
+          "revision_id": "render-fa1ee81ae2b8a506d84d2188"
+        },
+        "26": {
+          "clip_fingerprint": "cb3b6a5ef3624eedbaffcd53c01ce57ef35569c0565e946a2f09ec29f35038b6",
+          "clip_id": "clip-7d70931fa366d4d809d49f33",
+          "revision_id": "render-0d7501639e1130972ce3d218"
+        },
+        "27": {
+          "clip_fingerprint": "5a71c7c0b151f6f2284970863d59de0342eca9e6e75f9a1ffe6f605efe52194a",
+          "clip_id": "clip-1a234cc887dc78c9ca0c9264",
+          "revision_id": "render-e0aa7efea6c77c1b4b223d94"
+        },
+        "28": {
+          "clip_fingerprint": "c15cef16bebba391697c9cbff9ce79033bb0ac6424c9145593f88abb38bc4863",
+          "clip_id": "clip-925c4326c9921c618f9c2a46",
+          "revision_id": "render-a208ad5f5a3f6dde65cd778e"
+        },
+        "29": {
+          "clip_fingerprint": "da6a7e5a6c26554bbd9ade922c0c9f11a7c9287d7ed11965c8fb6539c801cba6",
+          "clip_id": "clip-f33a63b7bb120150420c48ff",
+          "revision_id": "render-45e4300f88c7948abc1ac0a9"
+        },
+        "3": {
+          "clip_fingerprint": "0b7fd33c9de1555ba861d62c6238aa50ffd77e55deee91976169110d545e0bb1",
+          "clip_id": "clip-f30d4cf3175e76afa57ad908",
+          "revision_id": "render-6de081dd41cce9af8d161dcf"
+        },
+        "30": {
+          "clip_fingerprint": "e064dba481a5ccbeee3e0c3eb22a02d6981fcaf2351a724511af1b0f6e6401bc",
+          "clip_id": "clip-b519744e3359ec5f952c869e",
+          "revision_id": "render-80a762f9fc8ee22294da616f"
+        },
+        "31": {
+          "clip_fingerprint": "fbdfdbfb157ab14efc985835a9e010b59a90488808c1d937ec9a0611127048b0",
+          "clip_id": "clip-45bd8e820e71ab93ab3ea51a",
+          "revision_id": "render-384e2c194aad31ac47c2a6c0"
+        },
+        "32": {
+          "clip_fingerprint": "42e7c2f02989868a150b7b5b4df57db9c1b61d0ea485d992eb9249e103663548",
+          "clip_id": "clip-92eb137ab387d499efd3972f",
+          "revision_id": "render-f990c64e206f90c14b84f652"
+        },
+        "33": {
+          "clip_fingerprint": "cea299312462223599246aa337625fa7de29021452c71d9ef23074e613c5f79b",
+          "clip_id": "clip-5cded0dabea749782c48cc6a",
+          "revision_id": "render-a63d195429c3cc5a873bda82"
+        },
+        "34": {
+          "clip_fingerprint": "d7cb3eda25d99cb8adf86b006db7c4680f04c7906ca09b6c6dea0dde91699f5d",
+          "clip_id": "clip-9fec13d5b49e0ce9d823f4f1",
+          "revision_id": "render-a9fcdda8e453d80df83967c2"
+        },
+        "35": {
+          "clip_fingerprint": "cb51086f8689660ccf9ce7080435a9bffe49db9a9c7ab61d2e59f8d35ac6cf76",
+          "clip_id": "clip-de6cbc8bbc73ba3f0ea0e7d2",
+          "revision_id": "render-a09ab2f98685709d545964ba"
+        },
+        "36": {
+          "clip_fingerprint": "ce94f77db9f6b403480bed26ce482b043337ea99e603e6d41732ecf5cdedc298",
+          "clip_id": "clip-e7ed3d63218d41b6812fd208",
+          "revision_id": "render-8719acfd3b0c7884471c4953"
+        },
+        "37": {
+          "clip_fingerprint": "811496a248b073f1b431ac09b4b1911af3a5815e14dad66016fe9cdca757012a",
+          "clip_id": "clip-0203e9c61fdebc4068357f13",
+          "revision_id": "render-42f9ddeee34f17453435fa3d"
+        },
+        "38": {
+          "clip_fingerprint": "9e928e7a9212862631b4be0baffe255675fbeda1b80e688ed959580ce9df7300",
+          "clip_id": "clip-ef3a60289640e742d0dba98a",
+          "revision_id": "render-37d96e8d56a2a9cf200d61e1"
+        },
+        "39": {
+          "clip_fingerprint": "24cb474a11fe4fba606ea34fe8959ebc6d4092995d931ec112b808df88fcbfc8",
+          "clip_id": "clip-2b34531d4592077cbe7775f6",
+          "revision_id": "render-5f1cb7e0799c68cdadcf1e19"
+        },
+        "4": {
+          "clip_fingerprint": "1849ed8e47c8c9df277a1a2cf75c39b0b10916ca9180c61d93e1ed698e0de184",
+          "clip_id": "clip-a690e5aef9b0fc0337a913c6",
+          "revision_id": "render-7d3b38170c366cad89d9a09c"
+        },
+        "40": {
+          "clip_fingerprint": "902a8736d8bf9d7d57d207f241f6699758dfc881b8dac1578580ee720d265fd2",
+          "clip_id": "clip-08a0cfe46d6ccd8bb64556f5",
+          "revision_id": "render-63dc2dd6d9efb7a447f10991"
+        },
+        "41": {
+          "clip_fingerprint": "4b6dc2d9748c8f6bbaec1f0f9d6b6b53e73b248b43c2c5678b9fdcca05d0bcb3",
+          "clip_id": "clip-39379010d411cac90912d818",
+          "revision_id": "render-46a389e1b43199449d6e11b5"
+        },
+        "42": {
+          "clip_fingerprint": "946345fecc5178cf4659b7fa1ed40d957ac4048a705c5e176744cc07af57eaa6",
+          "clip_id": "clip-44a17ce4272ce4b907a9c44f",
+          "revision_id": "render-1cecac18f98f8550004a294e"
+        },
+        "43": {
+          "clip_fingerprint": "3cc29f749a16a055dcf199f73a106d20031ad0ec0cc5843fadd7b1873ea2dd04",
+          "clip_id": "clip-9fd4f1ed253de54c347f3c54",
+          "revision_id": "render-d2d92e8eea6366de1e278358"
+        },
+        "44": {
+          "clip_fingerprint": "822333f32be2333ada3f35dca8a021c3c1025495f4cd6b6c5ed17ac761e13b29",
+          "clip_id": "clip-d1109d9af046d6d289568b3e",
+          "revision_id": "render-2350949d89700b5f2d38928c"
+        },
+        "45": {
+          "clip_fingerprint": "2496351276f3687adc17157fc4dbee90fb0e324c1e4b64afc72ba020db17743a",
+          "clip_id": "clip-4c8b2626195c5f2828020ef9",
+          "revision_id": "render-de4b6e4acb5d7eb730c6497d"
+        },
+        "46": {
+          "clip_fingerprint": "c634f6f2a4dafb4aac2bb58fc380db42594b22bfc112123a4c23d8513b5fbb3c",
+          "clip_id": "clip-22c8ead4303d1da6a8b1722c",
+          "revision_id": "render-b541092b6cc2ce9b35d4c094"
+        },
+        "47": {
+          "clip_fingerprint": "7ae6b7520b4d18e5d5fd9e37217a257d921a8e79ac5d6a7f5d74895783ad1f06",
+          "clip_id": "clip-6aa56f65268e6a95a1577720",
+          "revision_id": "render-165b3db7ce09a7e9256f2f0e"
+        },
+        "48": {
+          "clip_fingerprint": "ba5e6739909d3c2266a8f11c0b956ad1e563caed0cd03ef557bbeeda36f18944",
+          "clip_id": "clip-643c87e45184102bc42c9824",
+          "revision_id": "render-c18f3777c9fcb6bb8534feac"
+        },
+        "49": {
+          "clip_fingerprint": "9f993a1ef20ed44f8d8480d73de2950fb29645e6140b06ac0295f73853c8da81",
+          "clip_id": "clip-b8e9da5ee99709e30c38db07",
+          "revision_id": "render-28c2da2c48cc70a358a95d8f"
+        },
+        "5": {
+          "clip_fingerprint": "7e915110ae2998d7bb21304b06b600d61b2491074ac84f570eccf7062ba97378",
+          "clip_id": "clip-2c13d8e48e3836a35630db7e",
+          "revision_id": "render-4320b87599fbe43190e9a24c"
+        },
+        "50": {
+          "clip_fingerprint": "bb21eb132a48277aeed281f4dc82c0cd927d8c217fed5fb83ce7e0e62e9b454a",
+          "clip_id": "clip-74458f294a8a8008aae59f32",
+          "revision_id": "render-7a3dd5f197b1a213137f5e38"
+        },
+        "51": {
+          "clip_fingerprint": "3c3d8232377a7d306151254d9d06710053c8a1c9c7e1bb848a7d5f4088039cf0",
+          "clip_id": "clip-d3ae22c3314a62904861fc3a",
+          "revision_id": "render-62b9ba69710fd1f5af46fa89"
+        },
+        "52": {
+          "clip_fingerprint": "2bcb225c8a8935318d7bda46c0d546127e5de0e146111b84593ad356ad339d99",
+          "clip_id": "clip-ef5c653031e153fc7abf5884",
+          "revision_id": "render-7ace70cb84d31967a561944c"
+        },
+        "53": {
+          "clip_fingerprint": "f4d4e991d64708c4eebdcbc182cf89a6fad6bc67bfa697839fdbcf69b77112d9",
+          "clip_id": "clip-0d461c0f98fb134000fecc1e",
+          "revision_id": "render-d3625b6fe5de3b81894a2f69"
+        },
+        "54": {
+          "clip_fingerprint": "0ce309062d4f2bf796b5571a569b3ce410ae8c68c3bf7e890231b303deeac95f",
+          "clip_id": "clip-d05d3fb869b37de9b74ee9fa",
+          "revision_id": "render-7bf620db573c8b59725f8d06"
+        },
+        "55": {
+          "clip_fingerprint": "ac17db389da331c0332e4b48038c8e8bb820675d747753ac8c5f2aa6ef3245ad",
+          "clip_id": "clip-db4b2a72fca9beef3916a6a0",
+          "revision_id": "render-3244b547c6a493f24c461526"
+        },
+        "56": {
+          "clip_fingerprint": "9f3ea9a8c99c63b9c144accfdf2835e407949ca70cb2206e4299d1f5747c45fc",
+          "clip_id": "clip-ebc98bb0a15ed14cb6f4d388",
+          "revision_id": "render-4b378ddd782eefb3e2997a1a"
+        },
+        "57": {
+          "clip_fingerprint": "cc0a41dbf7d18e5f0d4ed7fb2140228955457b1f6a0d71a8d309f0108fb6128d",
+          "clip_id": "clip-9c2c7c8820fabb1f1caaff26",
+          "revision_id": "render-26a069ecf048cc0d716ff0e7"
+        },
+        "58": {
+          "clip_fingerprint": "8a2cca93916b523ab0e4de139bba727b20fbe4bdf4395ac51dac658cfabec743",
+          "clip_id": "clip-6e2b85a7836b1dc9a4f4e329",
+          "revision_id": "render-0fc0d6db9ba2a3764987843f"
+        },
+        "59": {
+          "clip_fingerprint": "1d8f209dabcf052b0008c161d92ae00a732bb34cae04ef619200febde8a13f1f",
+          "clip_id": "clip-22a9b9b8d79c54110ad2f1bb",
+          "revision_id": "render-5d04c8ae9f0f686cf43fd988"
+        },
+        "6": {
+          "clip_fingerprint": "4db47061ee190f9ac4db0a59ac333247214ae4b577958dbbfef293cfb791db51",
+          "clip_id": "clip-0e4141e10efc69313d1d0d3b",
+          "revision_id": "render-b3ccd1def37e1513894e1023"
+        },
+        "60": {
+          "clip_fingerprint": "fa10faf4bfbf69a4b6052df61cca9a59eebce9516066772f021c62b0fd6b6336",
+          "clip_id": "clip-5a343201f7da682000985f6c",
+          "revision_id": "render-6e2677349beb268c82570c77"
+        },
+        "61": {
+          "clip_fingerprint": "bbf6abe8c0c7f012f6594f2a2b4c97655438a0620a475c7647c9a3ee7c62a3db",
+          "clip_id": "clip-8467a47148d20b09355594be",
+          "revision_id": "render-aa6584a2201914bb966e9285"
+        },
+        "7": {
+          "clip_fingerprint": "6023b9a3064f102cff7d2c4a143e72357427ba8d6bd5f5ea270b9472a782d48d",
+          "clip_id": "clip-6b5b75045df71123850e72c9",
+          "revision_id": "render-a0ac17fb07d657bdeb1b4afd"
+        },
+        "8": {
+          "clip_fingerprint": "36de0702df0607bf486a2bd158da36aba81bf53d91ef3b560326cc4dd3d5ab31",
+          "clip_id": "clip-747609b5f9373828fe37e472",
+          "revision_id": "render-4d98a0fe7966f61d1cd2f67a"
+        },
+        "9": {
+          "clip_fingerprint": "238bcd20c0f0d8552f694e971e83b8eb12db04c2a28b2212d712919dfbe69d41",
+          "clip_id": "clip-3b2e3e1070dc53a07b46ff8d",
+          "revision_id": "render-e4f878bdc1c229171e55ed24"
+        }
+      },
+      "job_id": "scan-20261212-dd047623",
+      "project_id": "partner",
+      "project_repository": "thienthanbienspa-commits/autoclip-partner",
+      "registered_at": "2026-12-17T11:45:56Z",
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1"
+    }
+  },
   "repository": "thienthanbienspa-commits/autoclip-partner",
-  "sources": {},
+  "sources": {
+    "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1": {
+      "coverage": {
+        "reviewed": 32,
+        "visual_followups": 0,
+        "windows": 32
+      },
+      "duration": 9506.85,
+      "identity": "verified_hash",
+      "registered_at": "2026-12-17T08:22:54Z",
+      "review_state": "reviewed",
+      "run_observations": [],
+      "source_id": "sha256:d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "source_sha256": "d0684c30d14e038c9deebfbcbeba0180a20fab89cfd64887f9bb4ec56f6222d1",
+      "tags": [
+        "src-quickom-20261212-dd047623"
+      ],
+      "title": "",
+      "transcript_sha256": "2cc4a2988e18fe06c554cd1c16c3fd62a973ba85d9a6b4b5313b66f5fd7505b9"
+    }
+  },
   "version": 1
 }
